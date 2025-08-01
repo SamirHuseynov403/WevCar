@@ -1,0 +1,211 @@
+﻿@model WebCar.Models.ViewModels.CarViewModel
+@{
+    var model = Model;
+    var listCars = model.Cars;
+    var listVehicle = model.VehicleTypes;
+    var listBody = model.BodyTypes;
+    var listSeat = model.Seats;
+    var listEngine = model.EngineCapacities;
+    var maxPrice = model.MaxPriceCar;
+    var listDriveTypes = model.DriveTypes;
+    var listMarcas = model.Marcas;
+    var listModels = model.Models;
+}
+
+
+<!-- content begin -->
+<div class="no-bottom no-top zebra" id="content">
+    <div id="top"></div>
+
+    <!-- section begin -->
+    <section id="subheader" class="jarallax text-light">
+        <img src="images/background/2.jpg" class="jarallax-img" alt="">
+        <div class="center-y relative text-center">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        <h1>Cars</h1>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section close -->
+
+    <section id="section-cars">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+
+                    <div class="item_filter_group">
+                        <h4>Marca</h4>
+                        <div class="de_form">
+                            @{
+                                int marcaId = 0;
+                            }
+                            @foreach (var marca in listMarcas)
+                            {
+                                marcaId++;
+                                <div class="de_checkbox">
+                                    <input id="Marca_type_@marcaId" name="Marca_type_@marcaId" type="checkbox" value="Marca_type_@marcaId">
+                                    <label for="Marca_type_@marcaId">@marca</label>
+                                </div>
+                            }
+
+                        </div>
+                    </div>
+
+                    <div class="item_filter_group">
+                        <h4>Vehicle Type</h4>
+                        <div class="de_form">
+                            @foreach (var vt in listVehicle)
+                            {
+                                <div class="de_checkbox">
+                                    <input id="vehicle_type_1" name="vehicle_type_1" type="checkbox" value="vehicle_type_1">
+                                    <label for="vehicle_type_1">@vt</label>
+                                </div>
+                            }
+
+                        </div>
+                    </div>
+
+                    <div class="item_filter_group">
+                        <h4>Car Body Type</h4>
+                        <div class="de_form">
+                            @foreach (var bt in listBody)
+                            {
+                                <div class="de_checkbox">
+                                    <input id="car_body_type_1" name="car_body_type_1" type="checkbox" value="car_body_type_1">
+                                    <label for="car_body_type_1">@bt</label>
+                                </div>
+                            }
+
+                        </div>
+                    </div>
+
+                    <div class="item_filter_group">
+                        <h4>Car Seats</h4>
+                        <div class="de_form">
+                            @{
+                                int stId = 0;
+                            }
+                            @foreach (var st in listSeat)
+                            {
+                                stId++;
+                                <div class="de_checkbox">
+                                    <input id="car_seat_@stId" name="car_seat_@stId" type="checkbox" value="car_seat_@stId">
+                                    <label for="car_seat_@stId">@st</label>
+                                </div>
+                            }
+
+                        </div>
+                    </div>
+
+                    <div class="item_filter_group">
+                        <h4>Car Engine Capacity (cc)</h4>
+                        <div class="de_form">
+                            @{
+                                int enId = 0;
+                            }
+                            @foreach (var en in listEngine)
+                            {
+                                enId++;
+                                <div class="de_checkbox">
+                                    <input id="car_engine_@enId" name="car_engine_@enId" type="checkbox" value="car_engine_@enId">
+                                    <label for="car_engine_@enId">@en</label>
+                                </div>
+                            }
+
+
+                        </div>
+                    </div>
+
+                    <div class="item_filter_group">
+                        <h4>Car Drive Types </h4>
+                        <div class="de_form">
+                            @{
+                                int dtId = 0;
+                            }
+                            @foreach (var dt in listDriveTypes)
+                            {
+                                dtId++;
+                                <div class="de_checkbox">
+                                    <input id="car_driveType_@dtId" name="car_driveType_@dtId" type="checkbox" value="car_driveType_@dtId">
+                                    <label for="car_driveType_@dtId">@dt</label>
+                                </div>
+                            }
+
+
+                        </div>
+                    </div>
+
+                    <div class="item_filter_group">
+                        <h4>Price ($)</h4>
+                        <div class="price-input">
+                            <div class="field">
+                                <span>Min</span>
+                                <input type="number" class="input-min" value="0">
+                            </div>
+                            <div class="field">
+                                <span>Max</span>
+                                <input type="number" class="input-max" value="@maxPrice">
+                            </div>
+                        </div>
+                        <div class="slider">
+                            <div class="progress"></div>
+                        </div>
+                        <div class="range-input">
+                            <input type="range" class="range-min" min="0" max="2000" value="0" step="1">
+                            <input type="range" class="range-max" min="0" max="@maxPrice" value="@maxPrice" step="1">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-9">
+                    <div class="row">
+                        @{
+                            int a = 0;
+                        }
+                        @foreach (var cars in listCars)
+                        {
+                            @foreach (var item in cars.CarImages)
+                            {
+                                <div class="col-xl-4 col-lg-6">
+                                    <div class="de-item mb30">
+                                        <div class="d-img">
+                                            <img src="~/CarImage/@item.ImagePath" class="img-fluid" alt="" style="width:100%; height:135px; object-fit:cover;">
+                                        </div>
+                                        <div class="d-info">
+                                            <div class="d-text">
+                                                <h4>@item.Car.Model.Marka.Name @item.Car.Model.Name</h4>
+                                                <div class="d-item_like">
+                                                    <i class="fa fa-heart"></i><span>25</span>
+                                                </div>
+                                                <div class="d-atr-group">
+                                                    <span class="d-atr"><img src="images/icons/1-green.svg" alt="">@item.Car.Seat.Count</span>
+                                                    <span class="d-atr"><img src="images/icons/2-green.svg" alt="">2</span>
+                                                    <span class="d-atr"><img src="images/icons/3-green.svg" alt="">@item.Car.DoorType.Name</span>
+                                                    <span class="d-atr"><img src="images/icons/4-green.svg" alt="">@item.Car.BodyType.Name</span>
+                                                </div>
+                                                <div class="d-price">
+                                                    Daily rate from <span>@item.Car.Price</span>
+                                                    <a class="btn-main" href="@Url.Action("Index","Single",new{id =item.Car.Id})">Rent Now</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        }
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+</div>
+<!-- content close -->

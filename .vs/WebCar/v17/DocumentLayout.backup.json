@@ -1,0 +1,370 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\views\\single\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\views\\single\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\controllers\\singlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\controllers\\singlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\data\\entities\\carimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\data\\entities\\carimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\data\\entities\\marka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\data\\entities\\marka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\data\\entities\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\data\\entities\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\data\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\data\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\views\\car\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\views\\car\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\models\\viewmodels\\singleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\models\\viewmodels\\singleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\models\\viewmodels\\carviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\models\\viewmodels\\carviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\wwwroot\\js\\designesia.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\wwwroot\\js\\designesia.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\data\\datacontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\data\\datacontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\data\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\data\\entities\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\data\\entities\\featuredcars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\data\\entities\\featuredcars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|c:\\users\\mehemmed\\source\\repos\\webcar\\webcar\\data\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E5426E3-4CF6-41CF-9867-B1E921E2883F}|WebCar\\WebCar.csproj|solutionrelative:webcar\\data\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SingleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Models\\ViewModels\\SingleViewModel.cs",
+              "RelativeDocumentMoniker": "WebCar\\Models\\ViewModels\\SingleViewModel.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Models\\ViewModels\\SingleViewModel.cs",
+              "RelativeToolTip": "WebCar\\Models\\ViewModels\\SingleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T10:01:55.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Single\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebCar\\Views\\Single\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Single\\Index.cshtml",
+              "RelativeToolTip": "WebCar\\Views\\Single\\Index.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T09:59:11.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SingleController.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Controllers\\SingleController.cs",
+              "RelativeDocumentMoniker": "WebCar\\Controllers\\SingleController.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Controllers\\SingleController.cs",
+              "RelativeToolTip": "WebCar\\Controllers\\SingleController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:58:11.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Footer.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Shared\\_Footer.cshtml",
+              "RelativeDocumentMoniker": "WebCar\\Views\\Shared\\_Footer.cshtml",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Shared\\_Footer.cshtml",
+              "RelativeToolTip": "WebCar\\Views\\Shared\\_Footer.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwDYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T09:51:56.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Marka.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Marka.cs",
+              "RelativeDocumentMoniker": "WebCar\\Data\\Entities\\Marka.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Marka.cs",
+              "RelativeToolTip": "WebCar\\Data\\Entities\\Marka.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:42:11.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Model.cs",
+              "RelativeDocumentMoniker": "WebCar\\Data\\Entities\\Model.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Model.cs",
+              "RelativeToolTip": "WebCar\\Data\\Entities\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T09:42:03.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "additional-methods.js",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeDocumentMoniker": "WebCar\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeToolTip": "WebCar\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ViewState": "AgIAAD8FAAAAAAAAAAAUwF0FAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-01T07:33:47.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Car.cs",
+              "RelativeDocumentMoniker": "WebCar\\Data\\Entities\\Car.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Car.cs",
+              "RelativeToolTip": "WebCar\\Data\\Entities\\Car.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA8wB8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:52:40.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "WebCar\\Models\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "WebCar\\Models\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:35:12.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CarViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Models\\ViewModels\\CarViewModel.cs",
+              "RelativeDocumentMoniker": "WebCar\\Models\\ViewModels\\CarViewModel.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Models\\ViewModels\\CarViewModel.cs",
+              "RelativeToolTip": "WebCar\\Models\\ViewModels\\CarViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:34:24.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CarController.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Controllers\\CarController.cs",
+              "RelativeDocumentMoniker": "WebCar\\Controllers\\CarController.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Controllers\\CarController.cs",
+              "RelativeToolTip": "WebCar\\Controllers\\CarController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:28:44.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Seat.cs",
+              "RelativeDocumentMoniker": "WebCar\\Data\\Entities\\Seat.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Seat.cs",
+              "RelativeToolTip": "WebCar\\Data\\Entities\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T06:59:00.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Car\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebCar\\Views\\Car\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Car\\Index.cshtml",
+              "RelativeToolTip": "WebCar\\Views\\Car\\Index.cshtml",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAAAMYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T12:47:03.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "WebCar\\Data\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\Order.cs",
+              "RelativeToolTip": "WebCar\\Data\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T11:54:25.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarImage.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\CarImage.cs",
+              "RelativeDocumentMoniker": "WebCar\\Data\\Entities\\CarImage.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\CarImage.cs",
+              "RelativeToolTip": "WebCar\\Data\\Entities\\CarImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T10:26:57.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\DataContext\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebCar\\Data\\DataContext\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\DataContext\\AppDbContext.cs",
+              "RelativeToolTip": "WebCar\\Data\\DataContext\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T09:58:37.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebCar\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebCar\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T09:50:40.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebCar\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebCar\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFIAAACXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T09:50:33.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebCar\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebCar\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T09:50:27.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "designesia.js",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\wwwroot\\js\\designesia.js",
+              "RelativeDocumentMoniker": "WebCar\\wwwroot\\js\\designesia.js",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\wwwroot\\js\\designesia.js",
+              "RelativeToolTip": "WebCar\\wwwroot\\js\\designesia.js",
+              "ViewState": "AgIAABIIAAAAAAAAAAAUwCUIAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-01T07:36:17.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FeaturedCars.cs",
+              "DocumentMoniker": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\FeaturedCars.cs",
+              "RelativeDocumentMoniker": "WebCar\\Data\\Entities\\FeaturedCars.cs",
+              "ToolTip": "C:\\Users\\mehemmed\\source\\repos\\WebCar\\WebCar\\Data\\Entities\\FeaturedCars.cs",
+              "RelativeToolTip": "WebCar\\Data\\Entities\\FeaturedCars.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:08:13.055Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

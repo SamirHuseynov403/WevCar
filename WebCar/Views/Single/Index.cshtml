@@ -1,0 +1,189 @@
+﻿@model WebCar.Models.ViewModels.SingleViewModel
+@{
+    var model = Model;
+    var listCars = model;
+
+}
+
+
+<div class="no-bottom no-top zebra" id="content">
+    <div id="top"></div>
+
+    <!-- section begin -->
+    <section id="subheader" class="jarallax text-light">
+        <img src="images/background/2.jpg" class="jarallax-img" alt="">
+        <div class="center-y relative text-center">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        <h1>Vehicle Fleet</h1>
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section close -->
+
+    <section id="section-car-details">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div id="slider-carousel" class="owl-carousel">
+                        @foreach (var item in listCars.Cars)
+                        {
+                            @foreach (var i in item.CarImages)
+                            {
+                                <div class="item">
+                                    <img src="~/CarImage/@i.ImagePath" alt="">
+                                </div>
+                            }
+                        }
+                        
+                    </div>
+                </div>
+
+                @foreach (var item in listCars.Cars)
+                {
+                    <div class="col-lg-3">
+                        <h3>@item.Model.Marka.Name @item.Model.Name @item.Year</h3>
+                        <p>The BMW M2 is the high-performance version of the 2 Series 2-door coupé. The first generation of the M2 is the F87 coupé and is powered by turbocharged.</p>
+
+                        <div class="spacer-10"></div>
+
+                        <h4>Specifications</h4>
+                        <div class="de-spec">
+                            <div class="d-row">
+                                <span class="d-title">Body</span>
+                                <spam class="d-value">@item.BodyType.Name</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Seat</span>
+                                <spam class="d-value">@item.Seat.Count seats</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Door</span>
+                                <spam class="d-value">@item.DoorType.Name doors</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Luggage</span>
+                                <spam class="d-value">150</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Fuel Type</span>
+                                <spam class="d-value">@item.FuelType.Name</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Engine</span>
+                                <spam class="d-value">@item.EngineCapacity.Name</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Year</span>
+                                <spam class="d-value">@item.Year</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Mileage</span>
+                                <spam class="d-value">200</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Transmission</span>
+                                <spam class="d-value">Automatic</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Drive</span>
+                                <spam class="d-value">@item.DriveType.Name</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Fuel Economy</span>
+                                <spam class="d-value">18.5</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Exterior Color</span>
+                                <spam class="d-value">@item.CarColor.Name</spam>
+                            </div>
+                            <div class="d-row">
+                                <span class="d-title">Interior Color</span>
+                                <spam class="d-value">Black</spam>
+                            </div>
+                        </div>
+
+                        <div class="spacer-single"></div>
+
+                        <h4>Features</h4>
+                        <ul class="ul-style-2">
+                            <li>Bluetooth</li>
+                            <li>Multimedia Player</li>
+                            <li>Central Lock</li>
+                            <li>Sunroof</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="de-price text-center">
+                            Daily rate
+                            <h3>$@Convert.ToInt32(item.Price)</h3>
+                        </div>
+                        <div class="spacer-30"></div>
+                        <div class="de-box text-light mb25">
+                            <form name="contactForm" id='contact_form' method="post">
+                                <h4>Booking this car</h4>
+
+                                <div class="spacer-20"></div>
+
+                                <div class="row">
+                                    <div class="col-lg-12 mb20">
+                                        <h5>Pick Up Location</h5>
+                                        <input type="text" name="PickupLocation" onfocus="geolocate()" placeholder="Enter your pickup location" id="autocomplete" autocomplete="off" class="form-control">
+
+                                        <div class="jls-address-preview jls-address-preview--hidden">
+                                            <div class="jls-address-preview__header">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-12 mb20">
+                                        <h5>Drop Off Location</h5>
+                                        <input type="text" name="DropoffLocation" onfocus="geolocate()" placeholder="Enter your dropoff location" id="autocomplete2" autocomplete="off" class="form-control">
+
+                                        <div class="jls-address-preview jls-address-preview--hidden">
+                                            <div class="jls-address-preview__header">
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                </div>
+
+                                <input type='submit' id='send_message' value='Book Now' class="btn-main btn-fullwidth">
+
+                                <div class="clearfix"></div>
+
+                            </form>
+                        </div>
+
+                        <div class="de-box">
+                            <h4>Share</h4>
+                            <div class="de-color-icons">
+                                <span><i class="fa fa-twitter fa-lg"></i></span>
+                                <span><i class="fa fa-facebook fa-lg"></i></span>
+                                <span><i class="fa fa-reddit fa-lg"></i></span>
+                                <span><i class="fa fa-linkedin fa-lg"></i></span>
+                                <span><i class="fa fa-pinterest fa-lg"></i></span>
+                                <span><i class="fa fa-stumbleupon fa-lg"></i></span>
+                                <span><i class="fa fa-delicious fa-lg"></i></span>
+                                <span><i class="fa fa-envelope fa-lg"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                }
+
+                
+            </div>
+        </div>
+    </section>
+
+
+</div>
+<!-- content close -->
+
+<a href="#" id="back-to-top"></a>
